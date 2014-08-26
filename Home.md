@@ -1,7 +1,9 @@
 Standards-based Web Design Wiki
 
-Computer Setup Instructions
+Computer Setup Instructions:
 
-* [Mac]()
-* [Linux]()
-* [Windows]() (if you absolutely must)
+* [Mac](Mac-Setup)
+* [Linux](Linux-Setup)
+* [Windows](Windows-Setup) (if you absolutely must)
+
+* [Git/GitHub Setup Instructions]()

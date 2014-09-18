@@ -8,7 +8,6 @@ That will update your list of software packages and install Git and its dependen
     $ sudo add-apt-repository ppa:chris-lea/node.js
     $ sudo apt-get update
     $ sudo apt-get install nodejs
-    $ sudo apt-get install npm
 
 That will install Node.js and its package manager, npm. Then you can install the ``http-server`` node package for serving up web pages on the fly:
 

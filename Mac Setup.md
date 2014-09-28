@@ -57,7 +57,7 @@ In the Terminal app, type `git version` and press return. You should see `git ve
 
 Finally, you’ll install [Homebrew](http://brew.sh/), which gives you access to a whole galaxy of developer tools. To install Homebrew, just copy and paste the line below into your Terminal window, and press return:
 
-    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 You may be prompted to answer a few easy questions. A bunch of output will fly by. Once you’re returned to the command-line prompt, go onto the next step.
 

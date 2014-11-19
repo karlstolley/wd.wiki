@@ -1,4 +1,4 @@
-**YOU DO NOT NEED TO RUN THESE COMMANDS ON YOUR OWN COMPUTER.** `npm install haml-coffee coffee-script less` will suffice for a computer you control; the following instructions are for lab machines only.
+**YOU DO NOT NEED TO RUN THESE COMMANDS ON YOUR OWN COMPUTER.** `npm install -g haml-coffee coffee-script less` will suffice for a computer you control; the following instructions are for lab machines only.
 
 Specifically, because the `-g` flag is failing on the lab machines running `npm`, these instructions will allow you to set up the `haml-coffee`, `coffee-script`, and `less` packages for the lab machines:
 

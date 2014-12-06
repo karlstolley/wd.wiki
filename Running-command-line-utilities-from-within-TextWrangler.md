@@ -95,7 +95,7 @@ cd "$Dpath"
 case $Dext in
 
   haml ) haml -q "$BB_DOC_NAME" > "../$Dbase.html" ;;  #`-q` = use double quotes
-  less ) less "$BB_DOC_NAME" > "../css/$Dbase.css" ;;
+  less ) lessc "$BB_DOC_NAME" > "../css/$Dbase.css" ;;
 
 esac
 ```

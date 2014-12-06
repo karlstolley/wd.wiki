@@ -8,7 +8,7 @@ To run the scripts, first open the Scripts window through the TextWrangler menu.
 
 In the Scripts window, select the script from the list, then click on the "Run" button.
 
-When running a script, TextWrangler passes information about the frontmost open document to the script's environment.  (See the TextWrangler User Manual for more information.)
+When running a script, TextWrangler passes information about the frontmost open document to the script's environment.  (See the [TextWrangler User Manual](http://www.barebones.com/support/textwrangler/manual.html) for more information.)
 
 
 ## Example scripts

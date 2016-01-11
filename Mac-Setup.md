@@ -39,7 +39,7 @@ Once you've downloaded and installed XCode, open up the Terminal and type
 
 `git version`
 
-and hit the enter/return key. You should see output like `git version 1.8.3`
+and hit the enter/return key. You should see output like `git version 2.5.4 (Apple Git-61)`
 
 #### ii. Install XCode’s command-line tools
 
@@ -71,13 +71,13 @@ To install Node.js, once Homebrew has finished installing itself, just type `bre
 
 If you don’t already have a Terminal window open, you’ll need to pull up the Terminal app on your Mac. The easiest way to do this is through Spotlight Search: click the magnifying glass in the upper right-hand corner of your Mac, and start typing `Terminal`; click the result that appears labeled as an Application.
 
-At the prompt in the Terminal window (the prompt will look something like `janes-mac:~ $`), type `node -v` and hit the Return/Enter key. You’ll see another line of output similar to `v0.10.28`. (Depending on how soon you install Node.js, that version number may be slightly different, and that’s OK).
+At the prompt in the Terminal window (the prompt will look something like `janes-mac:~ $`), type `node -v` and hit the Return/Enter key. You’ll see another line of output similar to `v5.4.0`. (Depending on how soon you install Node.js, that version number may be slightly different, and that’s OK).
 
-Finally, you’ll use Node’s package manager, `npm`, to install a really handy piece of software that we’ll use in the workshop. Again at the prompt in the Terminal window, type:
+Finally, you’ll use Node’s package manager, `npm`, to install a really handy piece of software that we’ll use in class. Again at the prompt in the Terminal window, type:
 
     npm install http-server -g
 
-and then press return. Unlike the single-line output you saw above, Node will output many lines, concluding with lines like:
+and then press return (note the hyphen g, `-g` at the very end of the line). Unlike the single-line output you saw above, Node will output many lines, concluding with lines that look something like:
 
     npm http 200 https://registry.npmjs.org/mkdirp/-/mkdirp-0.0.7.tgz
     npm http 200 https://registry.npmjs.org/ent/-/ent-0.0.7.tgz

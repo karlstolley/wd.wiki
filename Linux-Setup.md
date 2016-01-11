@@ -5,9 +5,8 @@ If you’re running Linux, I assume you know what you’re doing with whatever d
 
 That will update your list of software packages and install Git and its dependences. To install Node.js, you'll need to run a couple of commands:
 
-    $ sudo add-apt-repository ppa:chris-lea/node.js
-    $ sudo apt-get update
-    $ sudo apt-get install nodejs
+    $ curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
+    $ sudo apt-get install -y nodejs
 
 That will install Node.js and its package manager, npm. Then you can install the ``http-server`` node package for serving up web pages on the fly:
 
@@ -17,7 +16,7 @@ That will install Node.js and its package manager, npm. Then you can install the
 
 ## For Other Distributions...
 
-You’ll need a text editor that handles syntax highlighting for HTML, CSS, and JavaScript. Use your package manager to install (or compile yourself) Git and Node.js. And with Node’s Package Manager (npm), do a global install of the http-server package by running `npm install http-server -g` in your terminal. Be sure to have Google Chromium or another web browser that has a JavaScript console and other dev tools.
+You’ll need a text editor that handles syntax highlighting for HTML, CSS, and JavaScript. Use your package manager to install (or compile yourself) Git and Node.js. See https://nodejs.org/en/download/package-manager/ for Node.js options (look for the v5 instructions). And with Node’s Package Manager (npm), do a global install of the http-server package by running `npm install http-server -g` in your terminal. Be sure to have Google Chromium or another web browser that has a JavaScript console and other dev tools.
 
 ## Other Useful Links
 

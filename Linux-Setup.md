@@ -6,7 +6,9 @@ If you’re running Linux, I assume you know what you’re doing with whatever d
 That will update your list of software packages and install Git and its dependences. To install Node.js, you'll need to run a couple of commands:
 
     $ curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
-    $ sudo apt-get install -y nodejs
+    $ sudo apt-get install -y nodejs build-essential
+    $ sudo ln -s /usr/bin/nodejs /usr/bin/node
+    $ sudo apt-get install npm
 
 That will install Node.js and its package manager, npm. Then you can install the ``http-server`` node package for serving up web pages on the fly:
 
